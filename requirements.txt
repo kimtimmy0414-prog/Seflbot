@@ -1,0 +1,4 @@
+discord.py-self
+aiohttp
+requests
+flask  # sleep 방지용 웹서버
